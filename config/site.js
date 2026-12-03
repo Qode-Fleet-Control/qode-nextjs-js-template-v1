@@ -10,6 +10,10 @@ export const site = {
   // Used by lib/format.js for every date, number and price on screen.
   locale: "en-US",
   currency: "USD",
+  // Pages render on the server AND in the browser, so dates must be formatted in one
+  // fixed zone or the two disagree (hydration errors, dates off by a day). Set this to
+  // where your users are, e.g. "Asia/Ho_Chi_Minh".
+  timeZone: "UTC",
 };
 
 export const navigation = [{ title: "Home", href: "/", icon: Home }];
