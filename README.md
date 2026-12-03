@@ -6,6 +6,8 @@ lifecycle contract (`bin/`, `fleet.conf`, deploy workflows, `compose.yaml`) with
 Listens on `0.0.0.0:$PORT` (default `3000`) and serves at the root (`/`) of its own hostname
 (`https://<hash>.<FLEET_APP_DOMAIN>/`); the health check hits `/health`. In the container: the standalone Next.js server (`node server.js`).
 
+**UI:** build screens from the pre-installed design kit; read [DESIGN.md](DESIGN.md) first.
+
 ## Origin
 
     npx create-next-app@latest qode-nextjs-js-template-v1 --js --eslint --app --no-src-dir --no-tailwind --import-alias "@/*" --use-npm --skip-install --disable-git --yes
@@ -73,9 +75,7 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+You can start editing the page by modifying `views/StartPage.jsx` (rendered by `app/page.js`). The page auto-updates as you edit the file.
 
 ## Learn More
 

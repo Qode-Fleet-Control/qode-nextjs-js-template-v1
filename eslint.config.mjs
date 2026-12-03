@@ -10,6 +10,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // The design kit's shadcn/ui files are vendored as-is (DESIGN.md): don't edit or lint them.
+    "components/ui/**",
+    "hooks/use-mobile.js",
   ]),
 ]);
 
